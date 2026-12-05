@@ -67,25 +67,25 @@ dnf5 install -y tmux
 dnf5 install -y alacritty
 dnf5 install -y distrobox
 dnf5 install -y dmenu
-dnf5 install -y dunst
+#dnf5 install -y dunst
 dnf5 install -y fastfetch
-dnf5 install -y flameshot
+#dnf5 install -y flameshot
 dnf5 install -y fzf
 dnf5 install -y gh
 dnf5 install -y git
-dnf5 install -y grim
-dnf5 install -y grimshot
+#dnf5 install -y grim
+#dnf5 install -y grimshot
 dnf5 install -y jetbrains-mono-fonts-all
-dnf5 install -y jgmenu
-dnf5 install -y jgmenu-gtktheme
-dnf5 install -y jgmenu-pmenu
+#dnf5 install -y jgmenu
+#dnf5 install -y jgmenu-gtktheme
+#dnf5 install -y jgmenu-pmenu
 dnf5 install -y lm_sensors
 dnf5 install -y lsd
 dnf5 install -y neovim
 dnf5 install -y NetworkManager-tui
 dnf5 install -y picom
-dnf5 install -y quickshell
-dnf5 install -y rofi
+#dnf5 install -y quickshell
+#dnf5 install -y rofi
 #dnf5 install -y swww
 dnf5 install -y vim
 #dnf5 install -y waypaper
@@ -141,26 +141,26 @@ flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.f
 # dnf5 -y install package
 # Disable COPRs so they don't end up enabled on the final image:
 # dnf5 -y copr disable ublue-os/staging
-dnf5 -y copr enable lionheartp/Hyprland
-dnf5 -y install awww
+#dnf5 -y copr enable lionheartp/Hyprland
+#dnf5 -y install awww
 #dnf5 -y install hyprland
 #dnf5 -y install dms
 #dnf5 -y install dms-greeter
 #dnf5 -y install quickshell
-dnf5 -y install hyprland-guiutils
+#dnf5 -y install hyprland-guiutils
 #dnf5 -y install hyprland-protocols
-dnf5 -y install hyprpaper
-dnf5 -y install nwg-look
-dnf5 -y copr disable lionheartp/Hyprland
+#dnf5 -y install hyprpaper
+#dnf5 -y install nwg-look
+#dnf5 -y copr disable lionheartp/Hyprland
 
 #dnf5 -y copr enable erikreider/packages
 #dnf5 -y install autotiling
 #dnf5 -y copr disable erikreider/packages
 
-dnf5 -y copr enable avengemedia/danklinux
-dnf5 -y install dms
-dnf5 -y install quickshell
-dnf5 -y copr disable avengemedia/danklinux
+#dnf5 -y copr enable avengemedia/danklinux
+#dnf5 -y install dms
+#dnf5 -y install quickshell
+#dnf5 -y copr disable avengemedia/danklinux
 
 #dnf5 copr enable heus-sueh/hyprland
 #dnf5 -y install swww
