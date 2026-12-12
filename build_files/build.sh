@@ -116,7 +116,7 @@ dnf5 install -y squashfuse
 dnf5 install -y virtualbox-guest-additions
 dnf5 install -y v4l-utils
 dnf5 install -y unzip
-#dnf5 install -y docker
+dnf5 install -y docker
 #dnf5 install -y rakuos-welcome-qt
 #dnf5 install -y rakuos-software-qt
 #dnf5 install -y greetd
@@ -153,14 +153,14 @@ flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.f
 #dnf5 -y install nwg-look
 #dnf5 -y copr disable lionheartp/Hyprland
 
-#dnf5 -y copr enable erikreider/packages
-#dnf5 -y install autotiling
-#dnf5 -y copr disable erikreider/packages
+dnf5 -y copr enable erikreider/packages
+dnf5 -y install autotiling
+dnf5 -y copr disable erikreider/packages
 
-#dnf5 -y copr enable avengemedia/danklinux
-#dnf5 -y install dms
-#dnf5 -y install quickshell
-#dnf5 -y copr disable avengemedia/danklinux
+dnf5 -y copr enable avengemedia/danklinux
+dnf5 -y install dms
+dnf5 -y install quickshell
+dnf5 -y copr disable avengemedia/danklinux
 
 #dnf5 copr enable heus-sueh/hyprland
 #dnf5 -y install swww
@@ -174,6 +174,10 @@ flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.f
 #dnf5 -y install swaylock-effects
 #dnf5 -y install xdg-portal-desktop-hyprland
 #dnf5 -y copr disable solopasha/hyprland
+
+dnf5 -y copr enable swayfx/swayfx
+dnf5 -y install swayfx
+dnf5 -y copr disable swayfx/swayfx
 
 dnf5 -y copr enable lilay/topgrade
 dnf5 -y install topgrade
