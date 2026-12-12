@@ -177,6 +177,7 @@ dnf5 -y copr disable avengemedia/danklinux
 
 dnf5 -y copr enable swayfx/swayfx
 dnf5 -y install swayfx
+dnf5 -y install swaybg
 dnf5 -y copr disable swayfx/swayfx
 
 dnf5 -y copr enable lilay/topgrade
