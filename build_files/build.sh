@@ -127,15 +127,15 @@ dnf5 install -y ccid
 dnf5 install -y kitty
 dnf5 install -y gnome-shell-extension-pop-shell
 # dnf5 install -y @securiy-lab
-dnf5 install -y cargo
+#dnf5 install -y cargo
 
 # enable flathub
 flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
 
-git clone https://github.com/rockenman1234/kalibunga.git
-cd kalibunga
-cargo build
-sudo cargo run
+#git clone https://github.com/rockenman1234/kalibunga.git
+#cd kalibunga
+#cargo build
+#sudo cargo run
 
 # Disable services
 #systemctl disable flatpak-add-fedora-repos.service
